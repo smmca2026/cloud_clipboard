@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cloud Clipboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>☁️ Cloud Clipboard</h1>
+
+        <textarea
+            id="clipboard"
+            placeholder="Type something here..."></textarea>
+
+        <div class="buttons">
+
+            <button onclick="saveClipboard()">
+                Save to Cloud
+            </button>
+
+            <button onclick="getClipboard()">
+                Get Clipboard
+            </button>
+
+        </div>
+
+        <div class="result">
+
+            <h3>Clipboard:</h3>
+
+            <p id="output"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
